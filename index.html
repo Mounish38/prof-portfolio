@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mounish Kumar Vinnakota - Data Engineer Portfolio">
+    <title>Mounish Kumar Vinnakota | Data Engineer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <span class="logo-text">MKV</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-particles"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text">Mounish Kumar Vinnakota</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        <span class="typing-text"></span>
+                    </h2>
+                    <p class="hero-description">
+                        Transforming raw data into actionable insights through scalable data pipelines,
+                        cloud architecture, and advanced analytics solutions.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <i class="fas fa-rocket"></i> View Projects
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <i class="fas fa-envelope"></i> Get In Touch
+                        </a>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/mounish" target="_blank" class="social-icon">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/mounish-vinnakota" target="_blank" class="social-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="mailto:mounish@example.com" class="social-icon">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-container">
+                        <div class="floating-icon" style="top: 10%; left: 10%;">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <div class="floating-icon" style="top: 20%; right: 15%;">
+                            <i class="fab fa-python"></i>
+                        </div>
+                        <div class="floating-icon" style="bottom: 20%; left: 15%;">
+                            <i class="fab fa-aws"></i>
+                        </div>
+                        <div class="floating-icon" style="bottom: 15%; right: 10%;">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <div class="profile-placeholder">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>Data Engineer & Analytics Specialist</h3>
+                    <p>
+                        I'm a passionate Data Engineer with expertise in building robust, scalable data
+                        infrastructure and creating efficient ETL/ELT pipelines. With a strong foundation
+                        in cloud technologies and big data frameworks, I specialize in transforming complex
+                        data challenges into elegant solutions.
+                    </p>
+                    <p>
+                        My experience spans across various industries, where I've designed and implemented
+                        data warehouses, real-time streaming pipelines, and analytics platforms that drive
+                        business intelligence and decision-making. I'm committed to data quality, automation,
+                        and building systems that scale.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <i class="fas fa-project-diagram"></i>
+                            <h4>15+</h4>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-database"></i>
+                            <h4>10TB+</h4>
+                            <p>Data Processed</p>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-code"></i>
+                            <h4>50K+</h4>
+                            <p>Lines of Code</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <div class="category-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3>Cloud Platforms</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">AWS (S3, EMR, Glue, Redshift)</span>
+                        <span class="skill-tag">Google Cloud Platform</span>
+                        <span class="skill-tag">Azure Data Factory</span>
+                        <span class="skill-tag">Databricks</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="category-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Programming</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">Scala</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">PySpark</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="category-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Big Data & Databases</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Apache Spark</span>
+                        <span class="skill-tag">Hadoop</span>
+                        <span class="skill-tag">Kafka</span>
+                        <span class="skill-tag">PostgreSQL</span>
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">Snowflake</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="category-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Data Engineering Tools</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Airflow</span>
+                        <span class="skill-tag">dbt</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">Kubernetes</span>
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">Jenkins</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="category-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Analytics & BI</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Tableau</span>
+                        <span class="skill-tag">Power BI</span>
+                        <span class="skill-tag">Looker</span>
+                        <span class="skill-tag">Pandas</span>
+                        <span class="skill-tag">NumPy</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="category-icon">
+                        <i class="fas fa-stream"></i>
+                    </div>
+                    <h3>Data Processing</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">ETL/ELT Design</span>
+                        <span class="skill-tag">Real-time Streaming</span>
+                        <span class="skill-tag">Data Warehousing</span>
+                        <span class="skill-tag">Data Modeling</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Explore my recent data engineering projects and solutions</p>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-cloud-upload-alt"></i>
+                        </div>
+                        <span class="project-tag">Cloud Migration</span>
+                    </div>
+                    <h3>Enterprise Data Lake Migration to AWS</h3>
+                    <p class="project-description">
+                        Led the migration of on-premises data infrastructure to AWS, building a scalable
+                        data lake using S3, Glue, and Athena. Implemented automated ETL pipelines processing
+                        2TB+ daily data volumes with 99.9% reliability.
+                    </p>
+                    <div class="project-details">
+                        <div class="detail-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Reduced data processing time by 60%</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Cost optimization saving $50K annually</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Automated data quality checks</span>
+                        </div>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-badge">AWS S3</span>
+                        <span class="tech-badge">Glue</span>
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">Terraform</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">
+                            <i class="fas fa-external-link-alt"></i> View Details
+                        </a>
+                        <a href="#" class="project-link">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-stream"></i>
+                        </div>
+                        <span class="project-tag">Real-time Processing</span>
+                    </div>
+                    <h3>Real-Time Analytics Pipeline with Kafka</h3>
+                    <p class="project-description">
+                        Designed and implemented a real-time data streaming platform using Apache Kafka and
+                        Spark Streaming to process and analyze user behavior data, enabling instant business
+                        insights and personalized recommendations.
+                    </p>
+                    <div class="project-details">
+                        <div class="detail-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Processing 100K events per second</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Sub-second latency for analytics</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Fault-tolerant architecture</span>
+                        </div>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-badge">Kafka</span>
+                        <span class="tech-badge">Spark Streaming</span>
+                        <span class="tech-badge">Scala</span>
+                        <span class="tech-badge">Redis</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">
+                            <i class="fas fa-external-link-alt"></i> View Details
+                        </a>
+                        <a href="#" class="project-link">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-warehouse"></i>
+                        </div>
+                        <span class="project-tag">Data Warehouse</span>
+                    </div>
+                    <h3>Modern Data Warehouse with Snowflake & dbt</h3>
+                    <p class="project-description">
+                        Built a comprehensive data warehouse solution using Snowflake and dbt, implementing
+                        dimensional modeling, data transformation layers, and automated testing to ensure
+                        data quality and reliability for business intelligence.
+                    </p>
+                    <div class="project-details">
+                        <div class="detail-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>150+ data models and transformations</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>90% test coverage with dbt tests</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>CI/CD pipeline integration</span>
+                        </div>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-badge">Snowflake</span>
+                        <span class="tech-badge">dbt</span>
+                        <span class="tech-badge">SQL</span>
+                        <span class="tech-badge">GitHub Actions</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">
+                            <i class="fas fa-external-link-alt"></i> View Details
+                        </a>
+                        <a href="#" class="project-link">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <span class="project-tag">ML Pipeline</span>
+                    </div>
+                    <h3>Automated ML Feature Store Platform</h3>
+                    <p class="project-description">
+                        Developed a centralized feature store platform using Databricks and MLflow to
+                        streamline feature engineering, enable feature reusability, and accelerate
+                        machine learning model development across multiple teams.
+                    </p>
+                    <div class="project-details">
+                        <div class="detail-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>500+ reusable features created</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Reduced feature development time by 70%</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Real-time and batch feature serving</span>
+                        </div>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-badge">Databricks</span>
+                        <span class="tech-badge">PySpark</span>
+                        <span class="tech-badge">MLflow</span>
+                        <span class="tech-badge">Delta Lake</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">
+                            <i class="fas fa-external-link-alt"></i> View Details
+                        </a>
+                        <a href="#" class="project-link">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <span class="project-tag">Analytics</span>
+                    </div>
+                    <h3>Customer 360 Analytics Platform</h3>
+                    <p class="project-description">
+                        Created a unified customer data platform integrating data from multiple sources
+                        (CRM, web analytics, transactions) to provide a 360-degree view of customers,
+                        enabling personalized marketing and customer insights.
+                    </p>
+                    <div class="project-details">
+                        <div class="detail-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Unified 5M+ customer profiles</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Integrated 12 data sources</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Interactive dashboards with Tableau</span>
+                        </div>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">Airflow</span>
+                        <span class="tech-badge">PostgreSQL</span>
+                        <span class="tech-badge">Tableau</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">
+                            <i class="fas fa-external-link-alt"></i> View Details
+                        </a>
+                        <a href="#" class="project-link">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <span class="project-tag">Data Governance</span>
+                    </div>
+                    <h3>Data Quality & Governance Framework</h3>
+                    <p class="project-description">
+                        Implemented an enterprise-wide data quality and governance framework using
+                        Great Expectations and custom Python tools to ensure data accuracy, completeness,
+                        and compliance with regulatory requirements.
+                    </p>
+                    <div class="project-details">
+                        <div class="detail-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>1000+ automated data quality checks</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Improved data accuracy by 85%</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Comprehensive data lineage tracking</span>
+                        </div>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-badge">Great Expectations</span>
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">Apache Atlas</span>
+                        <span class="tech-badge">Slack API</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">
+                            <i class="fas fa-external-link-alt"></i> View Details
+                        </a>
+                        <a href="#" class="project-link">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Professional Experience</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2021 - Present</div>
+                        <h3>Senior Data Engineer</h3>
+                        <h4>Tech Solutions Inc.</h4>
+                        <p>
+                            Leading data engineering initiatives for enterprise clients, designing and
+                            implementing scalable data pipelines, and mentoring junior engineers.
+                        </p>
+                        <ul class="experience-highlights">
+                            <li>Architected cloud-native data platforms processing 10TB+ daily</li>
+                            <li>Reduced data pipeline execution time by 65% through optimization</li>
+                            <li>Led team of 5 engineers in delivering critical data projects</li>
+                            <li>Implemented DataOps practices improving deployment frequency by 300%</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2019 - 2021</div>
+                        <h3>Data Engineer</h3>
+                        <h4>Analytics Corp</h4>
+                        <p>
+                            Developed ETL pipelines and data warehousing solutions, working closely with
+                            data scientists and analysts to deliver data-driven insights.
+                        </p>
+                        <ul class="experience-highlights">
+                            <li>Built and maintained 50+ production ETL pipelines</li>
+                            <li>Migrated legacy systems to modern cloud infrastructure</li>
+                            <li>Implemented data quality frameworks reducing errors by 80%</li>
+                            <li>Designed dimensional models for business intelligence</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2017 - 2019</div>
+                        <h3>Junior Data Engineer</h3>
+                        <h4>Data Insights Ltd.</h4>
+                        <p>
+                            Started career building data pipelines and supporting analytics infrastructure
+                            for various business units.
+                        </p>
+                        <ul class="experience-highlights">
+                            <li>Developed automated data ingestion processes</li>
+                            <li>Created data validation and monitoring systems</li>
+                            <li>Collaborated with cross-functional teams on data requirements</li>
+                            <li>Optimized SQL queries improving performance by 40%</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Let's collaborate on your next data engineering project</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <a href="mailto:mounish.vinnakota@email.com">mounish.vinnakota@email.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>LinkedIn</h4>
+                            <a href="https://linkedin.com/in/mounish-vinnakota" target="_blank">linkedin.com/in/mounish-vinnakota</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>GitHub</h4>
+                            <a href="https://github.com/mounish" target="_blank">github.com/mounish</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Location</h4>
+                            <p>Available for remote opportunities</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 Mounish Kumar Vinnakota. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
